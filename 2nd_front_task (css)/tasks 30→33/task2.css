@@ -1,0 +1,41 @@
+div{
+    width: 400px;
+    margin: 40px auto;
+    padding: 15px;
+    background-color: #eee;
+    border: 3px solid ;
+    border-color: rgb(255, 82, 82) rgb(55, 130, 242);
+    line-height: 1.6;
+    font-family: sans-serif;
+    position: relative;
+    text-align: center;
+    
+}
+span{
+    background-color: rgb(55, 130, 242);
+    width: 30px;
+    text-align: center;
+    color: #fff;
+    position: absolute;
+}
+.top-left{
+    top: -15px;
+    left: -15px;
+    border-right: 3px solid rgb(255, 82, 82); 
+    
+}
+.bottom-left{
+    bottom: -15px;
+    left: -15px;
+    border-right: 3px solid rgb(255, 82, 82); 
+}
+.top-right{
+    top: -15px;
+    right: -15px;
+    border-left: 3px solid rgb(255, 82, 82); 
+}
+.bottom-right{
+    bottom: -15px;
+    right: -15px;
+    border-left: 3px solid rgb(255, 82, 82); 
+}

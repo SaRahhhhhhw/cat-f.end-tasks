@@ -1,0 +1,11 @@
+div{
+    width: 100px;
+    height: 100px;
+    background-color: #ddd;
+    margin: 20px auto;
+    border-top-left-radius: 10px 20px;
+    border-bottom-right-radius: 10px 20px;
+    border-top-right-radius: 50%;
+    border-bottom-left-radius: 50%;
+    box-shadow: 0 0 10px 0 inset;
+}

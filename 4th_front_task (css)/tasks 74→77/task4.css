@@ -1,0 +1,75 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container {
+    width: 300px;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+}
+.box-e, .box-l {
+    width: 80px;
+    height: 140px;
+    display: grid;
+    grid-template-columns: repeat(4, 20px);
+    grid-template-rows: repeat(7, 20px);
+    margin: 0 15px;
+    position: relative;
+}
+.one, .two, .three, .four, .five, .six {
+    background-color: #323234;
+}
+.one   { grid-area: 1 / 1 / 8 / 2; } 
+.two   { grid-area: 1 / 2 / 2 / 5; } 
+.three { grid-area: 4 / 2 / 5 / 5; } 
+.four  { grid-area: 7 / 2 / 8 / 5; } 
+.five  { grid-area: 1 / 1 / 8 / 2; }
+.six   { grid-area: 7 / 2 / 8 / 5; }
+.square-e, .square-l {
+    width: 20px;
+    height: 20px;
+    background-color: #ff9800;
+    border: 2px solid #323234;
+    position: absolute;
+    z-index: 10;
+}
+.square-e {
+    top: 0;
+    left: 60px;
+    animation: move-square-e 6s linear infinite;
+}
+@keyframes move-square-e {
+    0%, 100% { transform: translate(0, 0); }
+    7%      { transform: translate(-60px, 0); }
+    14%     { transform: translate(-60px, 60px); }
+    21%     { transform: translate(0, 60px); }
+    28%     { transform: translate(-60px, 60px); }
+    35%     { transform: translate(-60px, 120px); }
+    42%     { transform: translate(0, 120px); }
+    49%     { transform: translate(-60px, 120px); }
+    56%     { transform: translate(-60px, 0); }
+    63%     { transform: translate(0, 0); }
+}
+.square-l {
+    bottom: 0;
+    left: 60px;
+    opacity: 0;
+    animation: move-square-l 6s ease 4s infinite;
+}
+@keyframes move-square-l {
+    0%      { transform: translate(0, 0); opacity: 0; }
+    5%      { transform: translate(0, 0); opacity: 1; }
+    15%     { transform: translate(-60px, 0); }
+    30%     { transform: translate(-60px, -120px); opacity: 1; }
+    40%, 100% { transform: translate(-60px, -120px); opacity: 0; }
+}

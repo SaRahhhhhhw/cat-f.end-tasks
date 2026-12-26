@@ -1,0 +1,58 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: sans-serif;
+}
+.parent{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+.child{
+    width: 100%;
+    background-color: #eee;
+    text-align: center;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    
+}
+h2{
+    margin: 15px 0;
+}
+@media (max-width: 767px) {
+    .child {
+        width: 100%;
+  }
+    .child h2 {
+        color: black;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .child:first-child{
+        width: 100%;
+    }
+    .child:not(:first-child) {
+        width: calc(33.33% - 7px);
+  }
+    .child h2 {
+        color: red;
+  }
+}
+@media (min-width: 992px){
+    .child:first-child,
+    .child:last-child{
+        width: 100%;
+    }
+    .child:nth-child(2),
+    .child:nth-child(3){
+        width: calc(50% - 5px);
+    }
+    
+    .child h2{
+        color: #4CB2A8;
+    }
+}

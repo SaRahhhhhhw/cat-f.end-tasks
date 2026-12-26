@@ -1,0 +1,32 @@
+*{
+    box-sizing: border-box;
+}
+div{
+    width: 200px;
+    height: 200px;
+    background-color: #607d8b;
+    margin: 120px auto;
+    border-bottom: solid 4px black;
+    position: relative;
+}
+div::before {
+    content: "";
+    position: absolute;
+    background-color: #000;
+    width: calc(141.42px - 4px) ;  /* 200/sqr(2)=141.42 */
+    height: calc(141.42px - 4px) ;
+    border-bottom: solid 4px #fff;
+    border-right: solid 4px #fff;
+    top: -70.71px; /* 141.42/2 */
+    left: 29.29px; /* (200-141.42)/2 */
+    transform: rotate(45deg);
+}
+div::after{
+    content: "Elzero";
+    position: absolute;
+    font-family: sans-serif;
+    color: #fff;
+    bottom: 0;
+    left: 0;
+    padding: 5px;
+}

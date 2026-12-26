@@ -1,0 +1,27 @@
+/* -------------1-------------- */
+div .child .title{
+    color: red;
+}
+div .title{
+    color: blue;
+}
+.title,
+p
+{
+    color: green;
+}
+/* ---------------2--------------- */
+
+.tit1,
+.tit2,
+.tit3,
+.tit4{
+    background-color: brown;
+    color: aliceblue;;
+    padding: 10px;
+    margin: 10px;
+    max-width: 400px;
+    max-height: 25px;
+    width: fit-content;
+    overflow: hidden;
+}

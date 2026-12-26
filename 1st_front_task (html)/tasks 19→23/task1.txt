@@ -1,0 +1,17 @@
+-semantic html elements:
+Header
+Nav
+Main
+Aside
+Picture
+Figure
+Footer
+FigCaption
+Section
+Ruby
+Data
+Article
+-non_existent elements in html:
+command
+install 
+text

@@ -1,0 +1,25 @@
+.one{
+    list-style: none;
+    font-family: sans-serif;
+}
+.one1,
+.one2,
+.one3{
+    background-color: #eee;
+    width: 400px;
+    margin: 20px auto;
+    padding: 10px;
+}
+.three{
+    list-style: upper-roman;
+}
+li{
+    background-color: #fff;
+    margin: 5px 0;
+    padding: 10px;
+}
+.four{
+    list-style-position: inside;
+    padding-left: 0px;
+    margin: 0px;
+}

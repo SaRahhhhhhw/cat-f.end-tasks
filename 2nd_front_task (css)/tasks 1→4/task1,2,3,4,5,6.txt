@@ -1,0 +1,91 @@
+Q1:
+
+  /* Any Element With Class Title */
+  .title {
+  }
+
+  /* Element With id nav */
+  #nav {
+  }
+
+  /* all div elements */
+  div {
+  }
+
+  /* all h2 elements*/
+  h2 {
+  }
+
+Q2:
+
+    <!-- external style -->
+    <link rel="stylesheet" href="css/file.css" />
+
+    <!--internal style -->
+    <style>
+    p {
+    color: red;
+    }
+    </style>
+
+    <!-- inline style -->
+    <p style="color: blue;">This Is Our Paragraph</p>
+
+Q3:
+	<!-- Write Path -->
+<link rel="stylesheet" href="assest/css/master.css" />
+
+Q4:
+    <!-- Write Path -->
+<link rel="stylesheet" href="../source/css/main.css" />
+
+Q5:
+    /* valid */
+._user-name {
+}
+
+/* valid */
+.-user-name {
+}
+
+/* not valid */
+.1user-name {
+}
+
+/* not valid */
+.@user-name {
+}
+
+/* not valid */
+.user@name {
+}
+
+/* valid */
+._user10name {
+}
+
+/* valid */
+.u {
+}
+
+Q6:
+
+/* bad */
+.USERNAME {
+}
+
+/* bad */
+.UserName {
+}
+
+/* good */
+.user-name {
+}
+
+/* bad */
+.userName {
+}
+
+/* bad */
+.usernameprofile {
+}

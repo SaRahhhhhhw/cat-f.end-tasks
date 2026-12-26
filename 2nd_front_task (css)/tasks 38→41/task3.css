@@ -1,0 +1,62 @@
+
+*{
+    box-sizing: border-box;
+}
+.parent{
+    width: 700px;
+    height: 300px;
+    margin: 20px auto;
+    text-align: center;
+    font-family: sans-serif;
+    position: relative;
+}
+.one{
+    width: 300px;
+    height: 300px;
+    margin: 20px ;
+    background-color: #eee;
+    display: inline-block;
+}
+.type{
+    color: #FFF;
+    font-weight: bold;
+    background-color: rgb(0, 176, 251);
+    width: 200px;
+    margin: 20px auto;
+    padding: 12px;
+    border-radius: 5px;
+}
+.price{
+    background-color: #ddd;
+    height: 200px;
+    width: 200px;
+    margin: auto;
+    border-radius: 50%;
+    line-height: 200px;
+    font-size: 40px;
+}
+.parent::after{
+    content: "";
+    position: absolute;
+    width: 2px;
+    background-color: rgb(0, 176, 251);
+    height: 100%;
+    left: 50%;
+    top: 20px;
+    
+}
+.parent::before{
+    content: "or";
+    background-color: #00b0fb;
+    color: #FFF;
+    font-weight: bold;
+    height: 25px;
+    width: 25px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 25px;
+    position: absolute;
+    top: 50%;
+    left: 340px;
+    z-index: 5;
+}

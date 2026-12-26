@@ -1,0 +1,23 @@
+1-
+	Q1: <!doctype html>
+	Q2: quirks mode
+	Q3: No
+	Q4: No
+	Q5: The elements h1 to h6 represent page headings with h1 	     being the largest and most important and the size and 	     importance decreasing significantly up to h6
+
+2- No, there is no difference
+ال attributes ممكن نكتبها بين " " او  ' ' او من غير خالص  
+
+3- No  الاتنين مش هيظهرو اصلا عشان hidden 
+
+4- yes, they are all the same
+
+5- 
+   title: global
+   href: not global
+   hidden: global
+   charset: not global
+   class: global
+   id: global
+   type: not global
+  

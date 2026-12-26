@@ -1,0 +1,61 @@
+/* ---------1------------- */
+#div{
+    font-size: 50px;
+    text-align: center;
+    text-shadow: 
+    1px 1px 0 red,
+    2px 2px 0 blue,
+    3px 3px 0 purple;
+}
+/* --------2---------- */
+.one,
+.two,
+.three{
+    font-size: 30px;
+    text-align: center;
+}
+.one{
+    text-transform: uppercase;
+}
+.two{
+    text-transform: capitalize;
+}
+.three{
+    text-transform: lowercase;
+}
+/* ------------3------------ */
+.a,
+.b,
+.c{
+    background-color: #ececec;
+    width: 400px;
+    padding: 15px;
+    margin: 20px auto;
+}
+.b{
+    white-space: nowrap;
+    overflow: hidden;
+    
+}
+.c{
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+/* ----------4------------ */
+a{
+    display: inline-block;
+    font-size: 50px;
+    font-weight: bold;
+    color: #FFF;
+    width: fit-content;
+    padding: 20px;
+    margin: 20px;
+    background-color: rgb(28, 153, 132);
+    text-decoration: none;
+    border-bottom: 10px solid rgba(23, 108, 78, 0.733);
+}
+.link{
+    width: fit-content;
+    margin: auto;
+}

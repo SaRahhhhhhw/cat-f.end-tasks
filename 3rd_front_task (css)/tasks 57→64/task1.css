@@ -1,0 +1,29 @@
+*{
+    box-sizing: border-box;
+    
+}
+.grid {
+    background-color: #ddd;
+    padding: 20px;
+    width: 800px;
+    height: 400px;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 40px 1fr;
+    gap: 15px;
+}
+.grid div{
+    background-color: rgb(92, 120, 139);
+    color: #fff;
+    text-align: center;
+    counter-increment: count;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+.grid div::before{
+    content: "Element " counter(count);
+}

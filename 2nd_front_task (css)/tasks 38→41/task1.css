@@ -1,0 +1,35 @@
+div{
+    width: 100px;
+    height: 100px;
+    background-color: #eee;
+    margin: 15px;
+    display: inline-block;
+    border-radius: 50%;
+    border: 3px solid black;
+    box-shadow: 
+    5px 3px 0px 0px rgb(60, 155, 243),
+    -5px -3px 0px 0px rgb(243, 60, 115);
+    counter-increment: count;
+    position: relative;
+    font-family: sans-serif;
+    text-align: center;
+    /* box-sizing: border-box; */
+}
+div::after{
+    content: counter(count);
+    position: absolute;
+    left: 40px;
+    top: -10px;
+    background-color: black;
+    color: #fff;
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    
+}
+div::before{
+    content: "Element";
+    position: absolute;
+    top: 40px;
+    right: 20px;
+}

@@ -1,0 +1,17 @@
+div{
+    font-family: sans-serif;
+    color: orangered;
+    font-weight: bold;
+    font-size: larger; 
+    width: 100px;
+    height: 100px;
+    background-color: #eee;
+    border-radius: 50%;
+    margin: 20px auto;
+    align-items: center;
+    box-shadow: 5px 0 0 0 orangered,
+    -5px 0 0 0 rgb(0, 176, 251);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

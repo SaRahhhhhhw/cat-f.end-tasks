@@ -1,0 +1,22 @@
+*{
+    box-sizing: border-box;
+}
+.grid {
+    background-color: #ddd;
+    padding: 20px;
+    width: 800px;
+    height: 400px;
+    display: grid;
+    grid-template-columns: auto 1fr 1fr auto;
+    grid-template-rows: 1fr 20px;
+    gap: 15px;
+    font-family: sans-serif;
+    color: #fff;
+    font-weight: bold;
+}
+.grid div{
+    background-color:#403f3f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

@@ -1,0 +1,35 @@
+*{
+    box-sizing: border-box;
+}
+div{
+    background-color: #eee;
+    font-weight: bolder;
+    letter-spacing: 3px;
+    height: 50px;
+    width: 400px;
+    margin: 20px auto;
+    text-align: center;
+    padding: 15px;
+    position: relative; 
+}
+div::first-letter{
+    color: orangered;
+}
+div::before{
+    content: "";
+    position: absolute;
+    top: -5px;
+    left: -5px;
+    width: 410px;
+    height: 60px;
+    z-index: -1;
+    background-image: linear-gradient(to right,
+        orangered 20%,
+        rgb(53, 180, 222) 20%,
+        rgb(53, 180, 222) 40%,
+        rgb(49, 194, 49) 40%,
+        rgb(49, 194, 49) 60%, 
+        rgb(221, 75, 99) 60%,
+        rgb(221, 75, 99) 80%,
+        rgb(142, 25, 210) 80%); 
+}

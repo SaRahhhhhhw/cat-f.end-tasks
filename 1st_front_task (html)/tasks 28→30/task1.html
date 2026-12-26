@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <title>form</title>
+        <meta name="description" content="form" />
+    </head>
+    <body>
+        <form action="" method="get">
+            <div>
+                <label for="tok" hidden>Token</label>
+                <input id="tok" type="hidden" value="b92f1fc2fce391ad7af633723afd3055" name="id"/>
+            </div>
+            <div>
+                <label for="email">Email</label>
+                <input id="email" type="email" value="o@o.com" readonly name="email" />
+            </div>
+            <hr>
+            <div>
+                <label for="name">Username</label>
+                <input id="name" type="text" autofocus minlength="5" maxlength="20" name="username" required/>
+            </div>
+            <hr>
+            <input type="reset" value="Empty"/>
+            <input type="submit" value="Send" />
+        </form>
+    </body>
+</html>

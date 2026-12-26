@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <title>Form</title>
+        <meta name="descriptio" content=""/>
+    </head>
+    <body>
+        <form action="test.py" method="post">
+            <input type="hidden" value="165545" name="id">
+            <div>
+                <label>Username</label>
+                <br>
+            <input type="text" required placeholder="your first name only" name="name">
+            </div> 
+            <hr>
+            <div>
+                <label>Password</label>
+                <br>
+                <input type="password" placeholder="choose strong one" name="password">
+            </div>
+            <hr>
+            <div>
+                <label>Mobile</label>
+                <br>
+                <input type="text" placeholder="+20100 (234) 123">
+            </div>
+            <br>
+            <div>
+                <label>Email</label>
+                <br>
+                <input type="email" required placeholder="it must be valid" name="email">
+            </div>
+            <hr>
+            <div>
+                <label>Subject</label>
+                <br>
+                <input type="text" placeholder="subject" name="subject">
+            </div>
+            <br>
+            <input type="submit" value="Send Data">
+            <input type="reset" value="Empty Form">
+        </form>
+    </body>
+</html>

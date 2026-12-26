@@ -1,0 +1,59 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background-color: #eee;
+    font-family: sans-serif;
+    margin: 30px;
+}
+.title{
+    color: #a9aaac;
+    line-height: 0.1;
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, auto);
+    gap: 10px;
+    align-content: space-between;
+}
+.grid div{
+    padding: 15px;
+    background-color: #fff;
+    border-bottom: 3px solid #fe4309;
+    position: relative;
+}
+.grid div::after{
+    content: '"';
+    position: absolute;
+    color: #7e7e7f8b;
+    font-size: 50px;
+    bottom: -20px;
+    right: 15px;
+    transform: rotate(10deg);
+}
+.osama{
+    grid-area: 1/1/2/3 ;
+}
+.shady{
+    grid-area: 1/4/4/5;
+}
+.mohamedi{
+    grid-area: 2/1/4/2;
+}
+.mahmoud{
+    grid-area: 2/2/3/4;
+}
+.ezz{
+    grid-area: 3/2/4/4;
+}
+.grid .shady,
+.grid .mahmoud,
+.grid .ibrahim
+{
+    color: #fff;
+    background-color: #000;
+}
+p{
+    line-height: 1.7;
+}

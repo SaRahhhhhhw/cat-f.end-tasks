@@ -1,0 +1,25 @@
+div{
+    font-family: sans-serif;
+    background-color: #ddd;
+    width: 300px;
+    margin: 20px auto;
+    padding: 20px;
+    position: relative;
+}
+div::first-letter{
+    color: #ddd;
+}
+div::before{
+    text-align: center;
+    width: 25px;
+    height: 40px;
+    content: "1";
+    background-color: red;
+    line-height: 40px;
+    font-weight: bold;
+    color: #fff;
+    position: absolute;
+    left: -10px;
+    top: 50%;
+    margin-top:-20px;
+}

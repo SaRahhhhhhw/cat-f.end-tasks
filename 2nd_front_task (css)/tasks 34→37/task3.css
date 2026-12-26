@@ -1,0 +1,31 @@
+p{
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    background-color: #e4e4e4;
+    width: 400px;
+    margin: 15px auto;
+    padding: 10px;
+    position: relative;
+    border-left: 3px solid rgb(229, 22, 115);
+
+}
+p::after{
+    content: attr(data-person);
+    position: absolute;
+    left: -100px;
+    top: 50%;
+    margin-top: -15px;
+    background-color: #e4e4e4;
+    width: 70px;
+    height: 30px;
+    text-align: center;
+    line-height: 30px; 
+    padding: 0px;
+}
+p::before{
+    content: "";
+    position: absolute;
+    border-width: 10px  ;
+    border-style: solid;
+    border-color: transparent rgb(229, 22, 115) transparent transparent;
+    left: -20px;
+}
